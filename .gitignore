@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.streamlit/secrets.toml
+campusiq.db
+*.sqlite
+*.sqlite3
+.DS_Store
